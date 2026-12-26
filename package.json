@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-card",
+  "version": "1.0.0",
+  "description": "PortfolioCard — portfolio builder with live preview and export (0-dep vanilla JS)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "author": "user",
+  "license": "MIT",
+  "keywords": ["portfolio", "builder", "resume", "vanilla"]
+}

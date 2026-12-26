@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PortfolioCard — Tạo hồ sơ cá nhân</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-emoji">🪪</span> <span>PortfolioCard</span></div>
+    <div class="topbar-stats" id="topbarStats"></div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-view="preview">👁️ Preview</button>
+    <button class="tab" data-view="editor">✏️ Editor</button>
+    <button class="tab" data-view="export">📤 Export</button>
+  </nav>
+
+  <main class="content">
+    <!-- Preview -->
+    <section class="view active" id="view-preview">
+      <div class="portfolio-card" id="portfolioPreview"></div>
+    </section>
+
+    <!-- Editor -->
+    <section class="view" id="view-editor">
+      <div class="card">
+        <div class="card-head"><h2>👤 Thông tin cá nhân</h2></div>
+        <div class="editor-grid">
+          <label>Tên
+            <input id="eName" type="text" placeholder="Nguyễn Văn A" maxlength="60">
+          </label>
+          <label>Vị trí
+            <input id="eTitle" type="text" placeholder="Frontend Developer" maxlength="80">
+          </label>
+          <label>Email
+            <input id="eEmail" type="email" placeholder="contact@example.com" maxlength="120">
+          </label>
+          <label>Website
+            <input id="eWebsite" type="url" placeholder="https://example.com" maxlength="120">
+          </label>
+          <label>Địa chỉ
+            <input id="eLocation" type="text" placeholder="Hà Nội, Việt Nam" maxlength="80">
+          </label>
+          <label>Bio
+            <textarea id="eBio" rows="3" maxlength="400" placeholder="Vài câu về bản thân..."></textarea>
+          </label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>🛠️ Kỹ năng</h2><button class="mini-btn" id="btnAddSkill">+ Thêm</button></div>
+        <div class="skills-wrap" id="skillsWrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>📦 Dự án</h2><button class="mini-btn" id="btnAddProject">+ Thêm</button></div>
+        <div id="projectsEditor"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>🔗 Liên kết</h2><button class="mini-btn" id="btnAddLink">+ Thêm</button></div>
+        <div id="linksEditor"></div>
+      </div>
+
+      <button class="btn-primary" id="btnSaveEditor">💾 Lưu hồ sơ</button>
+    </section>
+
+    <!-- Export -->
+    <section class="view" id="view-export">
+      <div class="card">
+        <div class="card-head"><h2>📤 Xuất hồ sơ</h2></div>
+        <div class="export-actions">
+          <button class="btn-success" id="btnExportJson">📄 Tải JSON</button>
+          <button class="btn-ghost" id="btnCopyShare">📋 Sao chép chia sẻ</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>🎯 Đoạn chia sẻ</h2></div>
+        <pre class="share-text" id="shareText"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">PortfolioCard · Hồ sơ cá nhân — lưu trên máy bạn</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
